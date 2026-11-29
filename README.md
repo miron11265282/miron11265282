@@ -6,6 +6,7 @@
 
 <p align="center">
 <a href="https://t.me/miron1126"><img src="https://img.shields.io/badge/Telegram-@miron1126-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+<a href="https://www.youtube.com/@Miron11265"><img src="https://img.shields.io/badge/YouTube-Miron11265-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 <a href="https://github.com/miron11265282"><img src="https://img.shields.io/badge/GitHub-miron11265282-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://miron11265282.github.io/PhoneLogy-Miron1126/"><img src="https://img.shields.io/badge/PhoneLogy-Играть_·_Play-e07a3c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="PhoneLogy"></a>
 </p>
@@ -361,6 +362,7 @@ const miron1126 = {
 |:-:|---|---|
 | 💬 | [Telegram @miron1126](https://t.me/miron1126) | Идеи, баги, просто поболтать |
 | 🐙 | [GitHub](https://github.com/miron11265282) | Код всех проектов |
+| ▶️ | [YouTube @Miron11265](https://www.youtube.com/@Miron11265) | Видео про мои игры |
 | 🐞 | [Сообщить о баге](https://github.com/miron11265282/PhoneLogy-Miron1126/issues/new/choose) | Если что-то сломалось в PhoneLogy |
 | ⭐ | [Поставить звезду](https://github.com/miron11265282/PhoneLogy-Miron1126) | Лучшая поддержка для меня |
 
