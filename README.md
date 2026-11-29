@@ -41,28 +41,80 @@
 
 ---
 
-## 📱 PhoneLogy
+## 🎮 Мои проекты · My projects
 
-<p align="center"><a href="https://github.com/miron11265282/PhoneLogy-Miron1126"><img src="assets/plan.jpg" width="100%" alt="PhoneLogy"></a></p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/miron11265282/PhoneLogy-Miron1126"><img src="assets/projects/phonelogy.jpg" alt="📱 PhoneLogy" width="100%"></a>
+<h3>📱 PhoneLogy</h3>
+<p>☕ <b>Главный проект.</b> Уютная мастерская по ремонту телефонов: 267 устройств, 51 поломка, 205 достижений, сюжет с тремя концовками и онлайн-рейтинг. Windows, браузер, Android, Mac, Linux.</p>
+<p><a href="https://miron11265282.github.io/PhoneLogy-Miron1126/play/"><img src="https://img.shields.io/badge/▶_Играть-2f7d6d?style=flat-square" alt="play"></a> <img src="https://img.shields.io/badge/JavaScript-555?style=flat-square" alt="JavaScript"> <a href="https://github.com/miron11265282/PhoneLogy-Miron1126/stargazers"><img src="https://img.shields.io/github/stars/miron11265282/PhoneLogy-Miron1126?style=flat-square&color=f2c14e&label=⭐" alt="stars"></a> <img src="https://img.shields.io/github/last-commit/miron11265282/PhoneLogy-Miron1126?style=flat-square&label=обновлено&color=8a5a3b" alt="updated"></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/miron11265282/FlashLab-Miron1126"><img src="assets/projects/flashlab.jpg" alt="⚡ Flash Lab 7" width="100%"></a>
+<h3>⚡ Flash Lab 7</h3>
+<p>🔧 Игра про прошивку и ремонт смартфонов: 654 модели, 609 прошивок, настоящий 3D-ремонт и детективная часть «Расследование».</p>
+<p><a href="https://miron11265282.github.io/FlashLab-Miron1126/"><img src="https://img.shields.io/badge/🌐_Сайт-f2b632?style=flat-square" alt="site"></a> <img src="https://img.shields.io/badge/HTML-555?style=flat-square" alt="HTML"> <a href="https://github.com/miron11265282/FlashLab-Miron1126/stargazers"><img src="https://img.shields.io/github/stars/miron11265282/FlashLab-Miron1126?style=flat-square&color=f2c14e&label=⭐" alt="stars"></a> <img src="https://img.shields.io/github/last-commit/miron11265282/FlashLab-Miron1126?style=flat-square&label=обновлено&color=8a5a3b" alt="updated"></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/miron11265282/TechShop-Miron1126"><img src="assets/projects/techshop.jpg" alt="🖥 TechShop" width="100%"></a>
+<h3>🖥 TechShop</h3>
+<p>🕹 «Почини. Собери. Разгони.» Ремонт компьютеров на Godot 4: начни в 1995 году с Pentium 75 в своей комнате и дойди до небоскрёба в 2026-м. Талисман — кошка Буся 🐈.</p>
+<p><a href="https://github.com/miron11265282/TechShop-Miron1126/releases"><img src="https://img.shields.io/badge/⬇_Релизы-f28c28?style=flat-square" alt="releases"></a> <img src="https://img.shields.io/badge/GDScript-555?style=flat-square" alt="GDScript"> <a href="https://github.com/miron11265282/TechShop-Miron1126/stargazers"><img src="https://img.shields.io/github/stars/miron11265282/TechShop-Miron1126?style=flat-square&color=f2c14e&label=⭐" alt="stars"></a> <img src="https://img.shields.io/github/last-commit/miron11265282/TechShop-Miron1126?style=flat-square&label=обновлено&color=8a5a3b" alt="updated"></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/miron11265282/miron1126mess"><img src="assets/projects/mess.jpg" alt="💬 miron1126mess" width="100%"></a>
+<h3>💬 miron1126mess</h3>
+<p>📨 Свой мессенджер: сообщения, звонки, группы и каналы, интерфейс в стиле Metro. Версии для компьютера и телефона.</p>
+<p><img src="https://img.shields.io/badge/HTML-555?style=flat-square" alt="HTML"> <a href="https://github.com/miron11265282/miron1126mess/stargazers"><img src="https://img.shields.io/github/stars/miron11265282/miron1126mess?style=flat-square&color=f2c14e&label=⭐" alt="stars"></a> <img src="https://img.shields.io/github/last-commit/miron11265282/miron1126mess?style=flat-square&label=обновлено&color=8a5a3b" alt="updated"></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/miron11265282/Numerology-miron1126"><img src="assets/projects/numerology.jpg" alt="🔮 Нумерология" width="100%"></a>
+<h3>🔮 Нумерология</h3>
+<p>✨ Приложение для Android и iOS: число судьбы, гороскопы, карта планет, 98 тестов, 60 игр и виджет дня на рабочем столе.</p>
+<p><img src="https://img.shields.io/badge/Java_·_Swift-555?style=flat-square" alt="Java_·_Swift"> <a href="https://github.com/miron11265282/Numerology-miron1126/stargazers"><img src="https://img.shields.io/github/stars/miron11265282/Numerology-miron1126?style=flat-square&color=f2c14e&label=⭐" alt="stars"></a> <img src="https://img.shields.io/github/last-commit/miron11265282/Numerology-miron1126?style=flat-square&label=обновлено&color=8a5a3b" alt="updated"></p>
+</td>
+<td width="50%" valign="top" align="center">
+<br><br>
+<img src="assets/mascot.svg" width="130" alt="Фоня"><br>
+<h3>🚧 Следующий проект?</h3>
+<p>Идеи принимаются в <a href="https://t.me/miron1126">Telegram</a> 😊</p>
+</td>
+</tr>
+</table>
 
-<table><tr>
-<td width="33%"><img src="assets/repair.jpg" alt=""></td>
-<td width="33%"><img src="assets/faces.jpg" alt=""></td>
-<td width="33%"><img src="assets/laptop.jpg" alt=""></td>
-</tr></table>
+### 🗺 Мой путь · My journey
 
-> ☕ Без таймеров и спешки: разбирай телефоны слой за слоем, болтай с клиентами и обустраивай свою мастерскую.
-> 267 устройств · 51 поломка · 205 достижений · сюжет с тремя концовками · онлайн-рейтинг.
+```mermaid
+timeline
+    title Мои проекты · 2026
+    Октябрь : 🔮 Нумерология (Android + iOS)
+    Ноябрь, 8 : 💬 miron1126mess
+    Ноябрь, 12 : ⚡ Flash Lab
+    Ноябрь, 13 : 🖥 TechShop на Godot
+    Ноябрь, 28 : 📱 PhoneLogy
+    Сейчас : 🚀 PhoneLogy v13 и дальше
+```
 
-<p align="center">
-<a href="https://miron11265282.github.io/PhoneLogy-Miron1126/play/"><img src="https://img.shields.io/badge/▶_Играть_в_браузере-2f7d6d?style=for-the-badge" alt="Play" height="36"></a>
-<a href="https://github.com/miron11265282/PhoneLogy-Miron1126/releases/latest/download/PhoneLogy-Setup.exe"><img src="https://img.shields.io/badge/⬇_Скачать_для_Windows-e07a3c?style=for-the-badge" alt="Download" height="36"></a>
-<a href="https://github.com/miron11265282/PhoneLogy-Miron1126"><img src="https://img.shields.io/badge/⭐_Исходники-8a5a3b?style=for-the-badge" alt="Source" height="36"></a>
-</p>
+### 🎯 Мои игры в цифрах
 
-<p align="center">
-<a href="https://github.com/miron11265282/PhoneLogy-Miron1126"><img src="https://github-readme-stats.vercel.app/api/pin/?username=miron11265282&repo=PhoneLogy-Miron1126&theme=transparent&title_color=e07a3c&icon_color=2f7d6d&text_color=8a5a3b&border_color=e8c9a0" alt="PhoneLogy card"></a>
-</p>
+| 📱 Устройств в играх | 🔧 Поломок | 🏆 Достижений | 🚀 Релизов PhoneLogy | 🌍 Языков |
+|:-:|:-:|:-:|:-:|:-:|
+| **900+** | **51** | **205** | **50+** | **RU · EN** |
+
+<details><summary>🎲 Случайные факты обо мне · Fun facts</summary>
+
+- ⚡ За один месяц сделал 5 проектов: игры, мессенджер и приложение
+- 🧸 В каждой игре есть свой талисман: Фоня в PhoneLogy и кошка Буся в TechShop
+- 🔨 Все телефоны в играх придуманы с нуля, никаких логотипов
+- 🎵 Музыка в PhoneLogy своя, лицензия CC0
+- ☕ Лучшее время для разработки — вечер с чаем
+</details>
 
 ---
 
