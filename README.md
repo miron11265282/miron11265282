@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/banner.jpg" alt="Miron1126" width="100%"></p>
 
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=800&size=26&duration=3200&pause=900&color=E07A3C&center=true&vCenter=true&width=720&lines=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21+%D0%AF+Miron1126+%F0%9F%91%8B;Hi%21+I+am+Miron1126+%F0%9F%91%8B;%D0%94%D0%B5%D0%BB%D0%B0%D1%8E+%D1%83%D1%8E%D1%82%D0%BD%D1%8B%D0%B5+%D0%B8%D0%B3%D1%80%D1%8B+%E2%98%95;I+make+cozy+games+%F0%9F%8E%AE;PhoneLogy+%E2%80%94+%D1%87%D0%B8%D0%BD%D0%B8+%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D1%8B%2C+%D0%BE%D1%82%D0%B4%D1%8B%D1%85%D0%B0%D0%B9+%F0%9F%93%B1;Flash+Lab+%E2%9A%A1+TechShop+%F0%9F%96%A5+%D0%B8+%D1%8D%D1%82%D0%BE+%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE+%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%BE;5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BE%D0%B2+%D0%B7%D0%B0+%D0%BC%D0%B5%D1%81%D1%8F%D1%86+%F0%9F%9A%80;267+%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%BE%D0%B2+%D1%80%D0%B0%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%BE+%D0%B1%D0%B5%D0%B7+%D0%B5%D0%B4%D0%B8%D0%BD%D0%BE%D0%B3%D0%BE+%D0%B2%D0%B8%D0%BD%D1%82%D0%B0+%D0%BD%D0%B0+%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B5+%F0%9F%AA%9B;%D0%A4%D0%BE%D0%BD%D1%8F+%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D1%91%D1%82+%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D1%82+%F0%9F%A4%96;%D0%9F%D0%B8%D1%88%D0%B8+%D0%B2+Telegram%3A+%40miron1126+%F0%9F%92%AC" alt="typing"></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=800&size=26&duration=3200&pause=900&color=E07A3C&center=true&vCenter=true&width=720&lines=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21+%D0%AF+Miron1126+%F0%9F%91%8B;Hi%21+I+am+Miron1126+%F0%9F%91%8B;%D0%94%D0%B5%D0%BB%D0%B0%D1%8E+%D1%83%D1%8E%D1%82%D0%BD%D1%8B%D0%B5+%D0%B8%D0%B3%D1%80%D1%8B+%E2%98%95;I+make+cozy+games+%F0%9F%8E%AE;PhoneLogy+%E2%80%94+%D1%87%D0%B8%D0%BD%D0%B8+%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D1%8B%2C+%D0%BE%D1%82%D0%B4%D1%8B%D1%85%D0%B0%D0%B9+%F0%9F%93%B1;Flash+Lab+%E2%9A%A1+TechShop+%F0%9F%96%A5+%D0%B8+%D1%8D%D1%82%D0%BE+%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE+%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%BE;6+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BE%D0%B2+%D0%B7%D0%B0+%D0%BC%D0%B5%D1%81%D1%8F%D1%86+%F0%9F%9A%80;267+%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%BE%D0%B2+%D1%80%D0%B0%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%BE+%D0%B1%D0%B5%D0%B7+%D0%B5%D0%B4%D0%B8%D0%BD%D0%BE%D0%B3%D0%BE+%D0%B2%D0%B8%D0%BD%D1%82%D0%B0+%D0%BD%D0%B0+%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B5+%F0%9F%AA%9B;%D0%A4%D0%BE%D0%BD%D1%8F+%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D1%91%D1%82+%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D1%82+%F0%9F%A4%96;%D0%9F%D0%B8%D1%88%D0%B8+%D0%B2+Telegram%3A+%40miron1126+%F0%9F%92%AC" alt="typing"></a>
 </p>
 
 <p align="center">
@@ -80,11 +80,17 @@
 <p>✨ Приложение для Android и iOS: число судьбы, гороскопы, карта планет, 98 тестов, 60 игр и виджет дня на рабочем столе.</p>
 <p><img src="https://img.shields.io/badge/Java_·_Swift-555?style=flat-square" alt="Java_·_Swift"> <a href="https://github.com/miron11265282/Numerology-miron1126/stargazers"><img src="https://img.shields.io/github/stars/miron11265282/Numerology-miron1126?style=flat-square&color=f2c14e&label=⭐" alt="stars"></a> <img src="https://img.shields.io/github/last-commit/miron11265282/Numerology-miron1126?style=flat-square&label=обновлено&color=8a5a3b" alt="updated"></p>
 </td>
-<td width="50%" valign="top" align="center">
-<br><br>
-<img src="assets/mascot.svg" width="130" alt="Фоня"><br>
-<h3>🚧 Следующий проект?</h3>
-<p>Идеи принимаются в <a href="https://t.me/miron1126">Telegram</a> 😊</p>
+<td width="50%" valign="top">
+<a href="https://github.com/miron11265282/TechVerse-Miron1126"><img src="assets/projects/techverse.jpg" alt="🧩 TechVerse" width="100%"></a>
+<h3>🧩 TechVerse</h3>
+<p>💿 Фан-игра про историю операционных систем (бывший OS Drop System Generator): открывай кейсы с 515 системами от MS-DOS до Windows 11 и Android, запускай их и зарабатывай. Дальше — «Мир устройств» и «Мир сборки ПК». Интерфейс в стиле Metro.</p>
+<p><a href="https://github.com/miron11265282/TechVerse-Miron1126/releases/latest"><img src="https://img.shields.io/badge/⬇_Скачать-1ba1e2?style=flat-square" alt="download"></a> <img src="https://img.shields.io/badge/JavaScript_·_Go-555?style=flat-square" alt="JavaScript_·_Go"> <a href="https://github.com/miron11265282/TechVerse-Miron1126/stargazers"><img src="https://img.shields.io/github/stars/miron11265282/TechVerse-Miron1126?style=flat-square&color=f2c14e&label=⭐" alt="stars"></a> <img src="https://img.shields.io/github/last-commit/miron11265282/TechVerse-Miron1126?style=flat-square&label=обновлено&color=8a5a3b" alt="updated"></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<img src="assets/mascot.svg" width="90" alt="Фоня"><br>
+<b>🚧 Следующий проект?</b> Идеи принимаются в <a href="https://t.me/miron1126">Telegram</a> 😊 · <a href="https://miron11265282.github.io/">🌐 Все проекты на одном сайте</a>
 </td>
 </tr>
 </table>
@@ -96,6 +102,7 @@ timeline
     title Мои проекты · 2026
     Октябрь : 🔮 Нумерология (Android + iOS)
     Ноябрь, 8 : 💬 miron1126mess
+    Ноябрь, 9 : 🧩 TechVerse
     Ноябрь, 12 : ⚡ Flash Lab
     Ноябрь, 13 : 🖥 TechShop на Godot
     Ноябрь, 28 : 📱 PhoneLogy
@@ -110,7 +117,7 @@ timeline
 
 <details><summary>🎲 Случайные факты обо мне · Fun facts</summary>
 
-- ⚡ За один месяц сделал 5 проектов: игры, мессенджер и приложение
+- ⚡ За один месяц сделал 6 проектов: игры, мессенджер и приложение
 - 🧸 В каждой игре есть свой талисман: Фоня в PhoneLogy и кошка Буся в TechShop
 - 🔨 Все телефоны в играх придуманы с нуля, никаких логотипов
 - 🎵 Музыка в PhoneLogy своя, лицензия CC0
@@ -126,7 +133,7 @@ miron1126@workshop:~$ whoami
 Miron1126 — разработчик уютных игр ☕
 
 miron1126@workshop:~$ ls ~/projects
-📱 PhoneLogy   ⚡ FlashLab   🖥 TechShop   💬 miron1126mess   🔮 Numerology
+📱 PhoneLogy   ⚡ FlashLab   🖥 TechShop   💬 miron1126mess   🧩 TechVerse   🔮 Numerology
 
 miron1126@workshop:~$ cat mood.txt
 Сегодня: 90% вдохновения, 10% чая. Нет, наоборот.
@@ -140,7 +147,7 @@ miron1126@workshop:~$ git commit -m "ещё одна фишка"
 [main 1126] ещё одна фишка  🎉 (и так 50 раз за день)
 
 miron1126@workshop:~$ uptime
-up 30 days, 5 projects, ∞ ideas
+up 30 days, 6 projects, ∞ ideas
 ```
 
 ```js
@@ -198,7 +205,7 @@ const miron1126 = {
 
 | | | | |
 |:-:|:-:|:-:|:-:|
-| 🥇<br>**Первый коммит**<br><sub>Сделал первый проект</sub> | 🚀<br>**Скорострел**<br><sub>5 проектов за месяц</sub> | 📱<br>**Телефонный маньяк**<br><sub>900+ устройств в играх</sub> | 🌍<br>**Полиглот**<br><sub>Игры на RU и EN</sub> |
+| 🥇<br>**Первый коммит**<br><sub>Сделал первый проект</sub> | 🚀<br>**Скорострел**<br><sub>6 проектов за месяц</sub> | 📱<br>**Телефонный маньяк**<br><sub>900+ устройств в играх</sub> | 🌍<br>**Полиглот**<br><sub>Игры на RU и EN</sub> |
 | 🪟<br>**Окна открыты**<br><sub>Сборка для Windows</sub> | 🤖<br>**Зелёный робот**<br><sub>Сборка для Android</sub> | 🍏<br>**Яблочко**<br><sub>Сборка для Mac</sub> | 🐧<br>**Пингвин**<br><sub>Сборка для Linux</sub> |
 | 📦<br>**Релизный конвейер**<br><sub>50+ релизов</sub> | 🎵<br>**Композитор**<br><sub>Своя музыка CC0</sub> | 🧸<br>**Талисманщик**<br><sub>Фоня и кошка Буся</sub> | 🕹<br>**Godot-путешественник**<br><sub>Игра на Godot 4</sub> |
 | 💬<br>**Свой мессенджер**<br><sub>Сделал miron1126mess</sub> | 🔮<br>**Нумеролог**<br><sub>98 тестов, 60 игр</sub> | 🏅<br>**205 ачивок**<br><sub>В одной игре</sub> | 🧭<br>**Учитель**<br><sub>Пошаговый план ремонта</sub> |
@@ -265,7 +272,7 @@ const miron1126 = {
 5. 🤖 Придумал талисмана Фоню
 6. 🐈 И кошку Бусю для TechShop
 7. 🌍 Делаю игры на двух языках
-8. 🚀 5 проектов за 30 дней
+8. 🚀 6 проектов за 30 дней
 9. 🌙 Лучшие идеи приходят ночью
 10. 🎵 В PhoneLogy играет своя музыка
 11. 📻 А ещё можно включить свои mp3 на радио
