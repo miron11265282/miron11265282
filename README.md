@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/banner.jpg" alt="Miron1126" width="100%"></p>
 
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=800&size=26&duration=3200&pause=900&color=E07A3C&center=true&vCenter=true&width=720&lines=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21+%D0%AF+Miron1126+%F0%9F%91%8B;Hi%21+I+am+Miron1126+%F0%9F%91%8B;%D0%94%D0%B5%D0%BB%D0%B0%D1%8E+%D1%83%D1%8E%D1%82%D0%BD%D1%8B%D0%B5+%D0%B8%D0%B3%D1%80%D1%8B+%E2%98%95;I+make+cozy+games+%F0%9F%8E%AE;PhoneLogy+%E2%80%94+%D1%87%D0%B8%D0%BD%D0%B8+%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D1%8B%2C+%D0%BE%D1%82%D0%B4%D1%8B%D1%85%D0%B0%D0%B9+%F0%9F%93%B1;Flash+Lab+%E2%9A%A1+TechShop+%F0%9F%96%A5+%D0%B8+%D1%8D%D1%82%D0%BE+%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE+%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%BE;6+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BE%D0%B2+%D0%B7%D0%B0+%D0%BC%D0%B5%D1%81%D1%8F%D1%86+%F0%9F%9A%80;267+%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%BE%D0%B2+%D1%80%D0%B0%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%BE+%D0%B1%D0%B5%D0%B7+%D0%B5%D0%B4%D0%B8%D0%BD%D0%BE%D0%B3%D0%BE+%D0%B2%D0%B8%D0%BD%D1%82%D0%B0+%D0%BD%D0%B0+%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B5+%F0%9F%AA%9B;%D0%A4%D0%BE%D0%BD%D1%8F+%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D1%91%D1%82+%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D1%82+%F0%9F%A4%96;%D0%9F%D0%B8%D1%88%D0%B8+%D0%B2+Telegram%3A+%40miron1126+%F0%9F%92%AC" alt="typing"></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=800&size=26&duration=3200&pause=900&color=E07A3C&center=true&vCenter=true&width=720&lines=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21+%D0%AF+Miron1126+%F0%9F%91%8B;Hi%21+I+am+Miron1126+%F0%9F%91%8B;%D0%94%D0%B5%D0%BB%D0%B0%D1%8E+%D1%83%D1%8E%D1%82%D0%BD%D1%8B%D0%B5+%D0%B8%D0%B3%D1%80%D1%8B+%F0%9F%94%A7;I+make+cozy+games+%F0%9F%8E%AE;PhoneLogy+%E2%80%94+%D1%87%D0%B8%D0%BD%D0%B8+%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D1%8B%2C+%D0%BE%D1%82%D0%B4%D1%8B%D1%85%D0%B0%D0%B9+%F0%9F%93%B1;Flash+Lab+%E2%9A%A1+TechShop+%F0%9F%96%A5+%D0%B8+%D1%8D%D1%82%D0%BE+%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE+%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%BE;6+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BE%D0%B2+%D0%B7%D0%B0+%D0%BC%D0%B5%D1%81%D1%8F%D1%86+%F0%9F%9A%80;553+%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0+%D1%80%D0%B0%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%BE+%D0%B1%D0%B5%D0%B7+%D0%B5%D0%B4%D0%B8%D0%BD%D0%BE%D0%B3%D0%BE+%D0%B2%D0%B8%D0%BD%D1%82%D0%B0+%D0%BD%D0%B0+%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B5+%F0%9F%AA%9B;%D0%A4%D0%BE%D0%BD%D1%8F+%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D1%91%D1%82+%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D1%82+%F0%9F%A4%96;%D0%9F%D0%B8%D1%88%D0%B8+%D0%B2+Telegram%3A+%40miron1126+%F0%9F%92%AC" alt="typing"></a>
 </p>
 
 <p align="center">
@@ -29,11 +29,11 @@
 - 🛠 Пишу на **JavaScript** (canvas, без фреймворков) и **Python**, собираю под Windows, Mac, Linux и Android
 - 🌍 Игры на **русском и английском**
 - 💬 Пиши в **[Telegram](https://t.me/miron1126)**, если есть идея, баг или просто хочешь поболтать
-- ⚡ Забавный факт: в PhoneLogy 267 устройств, и все придуманы с нуля
+- ⚡ Забавный факт: в PhoneLogy 553 устройства, и все придуманы с нуля
 
 <details><summary>🇬🇧 In English</summary>
 
-- 🎮 I make games you want to play in the evening with a cup of tea
+- 🎮 I make games you want to play on a quiet evening
 - 📱 Main project: **[PhoneLogy](https://miron11265282.github.io/PhoneLogy-Miron1126/)**, a cozy phone repair workshop
 - 🛠 I code in **JavaScript** (canvas, no frameworks) and **Python**, and ship to Windows, Mac, Linux and Android
 - 🌍 My games are in **Russian and English**
@@ -49,7 +49,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/miron11265282/PhoneLogy-Miron1126"><img src="assets/projects/phonelogy.jpg" alt="📱 PhoneLogy" width="100%"></a>
 <h3>📱 PhoneLogy</h3>
-<p>☕ <b>Главный проект.</b> Уютная мастерская по ремонту телефонов: 267 устройств, 51 поломка, 205 достижений, сюжет с тремя концовками и онлайн-рейтинг. Windows, браузер, Android, Mac, Linux.</p>
+<p>📱 <b>Главный проект.</b> Уютная мастерская по ремонту электроники: 553 устройства, 92 поломки, 309 достижений, древо навыков, 58 песен, сюжет с тремя концовками и онлайн-рейтинг. Windows, браузер, Android, Mac, Linux.</p>
 <p><a href="https://miron11265282.github.io/PhoneLogy-Miron1126/play/"><img src="https://img.shields.io/badge/▶_Играть-2f7d6d?style=flat-square" alt="play"></a> <img src="https://img.shields.io/badge/JavaScript-555?style=flat-square" alt="JavaScript"> <a href="https://github.com/miron11265282/PhoneLogy-Miron1126/stargazers"><img src="https://img.shields.io/github/stars/miron11265282/PhoneLogy-Miron1126?style=flat-square&color=f2c14e&label=⭐" alt="stars"></a> <img src="https://img.shields.io/github/last-commit/miron11265282/PhoneLogy-Miron1126?style=flat-square&label=обновлено&color=8a5a3b" alt="updated"></p>
 </td>
 <td width="50%" valign="top">
@@ -106,14 +106,15 @@ timeline
     Ноябрь, 12 : ⚡ Flash Lab
     Ноябрь, 13 : 🖥 TechShop на Godot
     Ноябрь, 28 : 📱 PhoneLogy
-    Сейчас : 🚀 PhoneLogy v13 и дальше
+    Ноябрь, 30 : 🔌 PhoneLogy v15, периферия и древо навыков
+    Сейчас : 🚀 PhoneLogy v16 и дальше
 ```
 
 ### 🎯 Мои игры в цифрах
 
 | 📱 Устройств в играх | 🔧 Поломок | 🏆 Достижений | 🚀 Релизов PhoneLogy | 🌍 Языков |
 |:-:|:-:|:-:|:-:|:-:|
-| **900+** | **51** | **205** | **50+** | **RU · EN** |
+| **1500+** | **92** | **309** | **70+** | **RU · EN** |
 
 <details><summary>🎲 Случайные факты обо мне · Fun facts</summary>
 
@@ -156,8 +157,8 @@ const miron1126 = {
   languages: ["Русский 🇷🇺", "English 🇬🇧", "JavaScript", "Python", "GDScript"],
   favouriteTool: "отвёртка (клавиша 2) 🪛",
   mascot: "Фоня 🤖",
-  fuel: ["☕ чай", "🍪 печенье", "🎵 lo-fi"],
-  currentlyBuilding: "PhoneLogy v13+",
+  fuel: ["🎵 музыка", "🍪 печенье", "🔧 паяльник"],
+  currentlyBuilding: "PhoneLogy v16+",
   dream: "чтобы в мои игры играли миллионы 🌍",
   contact: "https://t.me/miron1126",
 };
@@ -207,9 +208,9 @@ const miron1126 = {
 |:-:|:-:|:-:|:-:|
 | 🥇<br>**Первый коммит**<br><sub>Сделал первый проект</sub> | 🚀<br>**Скорострел**<br><sub>6 проектов за месяц</sub> | 📱<br>**Телефонный маньяк**<br><sub>900+ устройств в играх</sub> | 🌍<br>**Полиглот**<br><sub>Игры на RU и EN</sub> |
 | 🪟<br>**Окна открыты**<br><sub>Сборка для Windows</sub> | 🤖<br>**Зелёный робот**<br><sub>Сборка для Android</sub> | 🍏<br>**Яблочко**<br><sub>Сборка для Mac</sub> | 🐧<br>**Пингвин**<br><sub>Сборка для Linux</sub> |
-| 📦<br>**Релизный конвейер**<br><sub>50+ релизов</sub> | 🎵<br>**Композитор**<br><sub>Своя музыка CC0</sub> | 🧸<br>**Талисманщик**<br><sub>Фоня и кошка Буся</sub> | 🕹<br>**Godot-путешественник**<br><sub>Игра на Godot 4</sub> |
-| 💬<br>**Свой мессенджер**<br><sub>Сделал miron1126mess</sub> | 🔮<br>**Нумеролог**<br><sub>98 тестов, 60 игр</sub> | 🏅<br>**205 ачивок**<br><sub>В одной игре</sub> | 🧭<br>**Учитель**<br><sub>Пошаговый план ремонта</sub> |
-| 🎨<br>**Уютный дизайнер**<br><sub>Дерево, коврик, чай</sub> | 🐍<br>**Корм для змейки**<br><sub>Змейка ест коммиты</sub> | 🌙<br>**Ночной кодер**<br><sub>Коммиты в 2 часа ночи</sub> | 🔒<br>**???**<br><sub>Секретное достижение</sub> |
+| 📦<br>**Релизный конвейер**<br><sub>70+ релизов</sub> | 🎵<br>**Композитор**<br><sub>Своя музыка CC0</sub> | 🧸<br>**Талисманщик**<br><sub>Фоня и кошка Буся</sub> | 🕹<br>**Godot-путешественник**<br><sub>Игра на Godot 4</sub> |
+| 💬<br>**Свой мессенджер**<br><sub>Сделал miron1126mess</sub> | 🔮<br>**Нумеролог**<br><sub>98 тестов, 60 игр</sub> | 🏅<br>**309 ачивок**<br><sub>В одной игре</sub> | 🧭<br>**Учитель**<br><sub>Пошаговый план ремонта</sub> |
+| 🎨<br>**Уютный дизайнер**<br><sub>Дерево, коврик, лампа</sub> | 🐍<br>**Корм для змейки**<br><sub>Змейка ест коммиты</sub> | 🌙<br>**Ночной кодер**<br><sub>Коммиты в 2 часа ночи</sub> | 🔒<br>**???**<br><sub>Секретное достижение</sub> |
 
 ---
 
@@ -247,7 +248,7 @@ const miron1126 = {
 8. 🔍 Дешёвая деталь может оказаться подделкой. Лупа (`9`) не врёт.
 9. ✅ Перед тем как закрыть крышку, нажми `C`: помощник проверит сборку.
 10. 🎯 После замены экрана сделай калибровку.
-11. ☕ Уставший мастер теряет винты. Сделай чай.
+11. 🧘 Уставший мастер теряет винты. Сделай перерыв.
 12. 🙂 Довольный клиент приводит друзей.
 13. 🧾 Сфотографируй телефон при приёме, чтобы не было споров.
 14. 💬 Поболтай с клиентом: иногда он сам расскажет, где поломка.
@@ -266,8 +267,8 @@ const miron1126 = {
 <details><summary>🎲 Открыть все 50 (осторожно, много)</summary>
 
 1. 🎮 Делаю игры, в которые сам хочу играть
-2. ☕ Чай > кофе (но кофе тоже ок)
-3. 📱 Разобрал в своих играх больше 900 виртуальных устройств
+2. 🎵 Под музыку код пишется быстрее
+3. 📱 Разобрал в своих играх больше 1500 виртуальных устройств
 4. 🪛 Ни разу не потерял ни одного виртуального винта
 5. 🤖 Придумал талисмана Фоню
 6. 🐈 И кошку Бусю для TechShop
@@ -283,7 +284,7 @@ const miron1126 = {
 16. 🖥 В TechShop можно начать в 1995 году с Pentium 75
 17. ⚡ В Flash Lab 609 прошивок
 18. 🧪 В PhoneLogy есть клей, который надо наносить самому
-19. 🏆 205 достижений в одной игре, и некоторые секретные
+19. 🏆 309 достижений в одной игре, и некоторые секретные
 20. 🎲 22 мини-игры живут прямо в телефонах клиентов
 21. 🐟 В PhoneLogy можно рыбачить после работы
 22. 🎸 И играть на гитаре
@@ -353,7 +354,7 @@ const miron1126 = {
 
 | | Трек | Настроение |
 |:-:|---|---|
-| ▶️ | 🌧 Rain Window | Дождь за окном и тёплый чай |
+| ▶️ | 🌧 Rain Window | Дождь за окном и тёплый свет лампы |
 | ⏭ | 🍳 Kitchen Light | Утро в мастерской |
 | ⏭ | 🚌 Last Bus | Вечер, последний клиент ушёл |
 | ⏭ | 💓 Neon Heartbeat | Ночной ремонт под неон |
