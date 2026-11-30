@@ -88,6 +88,14 @@
 </td>
 </tr>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/miron11265282/MironHub"><img src="assets/projects/hub.jpg" alt="🧰 Miron Hub" width="100%"></a>
+<h3>🧰 Miron Hub — все проекты в одном окне</h3>
+<p>🚀 Лаунчер: одной кнопкой качает, обновляет и запускает все мои игры и программы, показывает новости каждого релиза и считает наигранное время. Windows, Mac и Linux, обновляется сам.</p>
+<p><a href="https://github.com/miron11265282/MironHub/releases/latest/download/MironHub-Setup.exe"><img src="https://img.shields.io/badge/⬇_Скачать_для_Windows-e0703f?style=flat-square" alt="download"></a> <img src="https://img.shields.io/badge/Electron-555?style=flat-square" alt="Electron"> <a href="https://github.com/miron11265282/MironHub/stargazers"><img src="https://img.shields.io/github/stars/miron11265282/MironHub?style=flat-square&color=f2c14e&label=⭐" alt="stars"></a></p>
+</td>
+</tr>
+<tr>
 <td colspan="2" align="center">
 <img src="assets/mascot.svg" width="90" alt="Фоня"><br>
 <b>🚧 Следующий проект?</b> Идеи принимаются в <a href="https://t.me/miron1126">Telegram</a> 😊 · <a href="https://miron11265282.github.io/">🌐 Все проекты на одном сайте</a>
@@ -134,7 +142,7 @@ miron1126@workshop:~$ whoami
 Miron1126 — разработчик уютных игр ☕
 
 miron1126@workshop:~$ ls ~/projects
-📱 PhoneLogy   ⚡ FlashLab   🖥 TechShop   💬 miron1126mess   🧩 TechVerse   🔮 Numerology
+📱 PhoneLogy   ⚡ FlashLab   🖥 TechShop   💬 miron1126mess   🧩 TechVerse   🔮 Numerology   🧰 Miron Hub
 
 miron1126@workshop:~$ cat mood.txt
 Сегодня: 90% вдохновения, 10% чая. Нет, наоборот.
