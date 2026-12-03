@@ -4,7 +4,7 @@
 
 Делаю игры про технику: чинить телефоны, прошивать смартфоны, собирать компьютеры, доставать удалённые файлы. Пишу на JavaScript без фреймворков, иногда беру Godot и Python. Всё бесплатно, большую часть можно запустить прямо в браузере.
 
-Нашёл баг или есть идея? Пиши в [Telegram @miron1126](https://t.me/miron1126), я читаю всё. Трейлеры лежат на [YouTube](https://www.youtube.com/@Miron11265), все проекты на одной странице: [miron11265282.github.io](https://miron11265282.github.io/).
+Нашёл баг или есть идея? Пиши в [Telegram @miron1126](https://t.me/miron1126), я читаю всё. Трейлеры лежат на [YouTube](https://www.youtube.com/@Miron11265), все проекты на одном 3D-сайте, где телефон разбирается и превращается в компьютер: [miron11265282.github.io](https://miron11265282.github.io/).
 
 ### Мои игры и приложения
 
@@ -32,7 +32,7 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://miron11265282.github.io/FlashLab-Miron1126/"><img src="assets/bento/fl.webp" alt="Flash Lab 7" width="100%"></a>
-<p><a href="https://miron11265282.github.io/FlashLab-Miron1126/"><b>Открыть</b></a> &nbsp; <a href="https://github.com/miron11265282/FlashLab-Miron1126">Код</a></p>
+<p><a href="https://github.com/miron11265282/FlashLab-Miron1126/releases/latest"><b>Скачать</b></a> &nbsp; <a href="https://miron11265282.github.io/FlashLab-Miron1126/">Сайт</a> &nbsp; <a href="https://github.com/miron11265282/FlashLab-Miron1126">Код</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://miron11265282.github.io/TechVerse-Miron1126/"><img src="assets/bento/tv.webp" alt="TechVerse" width="100%"></a>
@@ -42,11 +42,11 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://miron11265282.github.io/mess/"><img src="assets/bento/ms.webp" alt="miron1126mess" width="100%"></a>
-<p><a href="https://miron11265282.github.io/mess/"><b>Сайт</b></a></p>
+<p><a href="https://miron11265282.github.io/mess/"><b>Сайт</b></a> &nbsp; <a href="https://miron11265282.github.io/mess/classic.html#chat">Демо в браузере</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://miron11265282.github.io/Numerology-miron1126/"><img src="assets/bento/nm.webp" alt="Нумерология" width="100%"></a>
-<p><a href="https://github.com/miron11265282/Numerology-miron1126/releases"><b>Скачать</b></a> &nbsp; <a href="https://github.com/miron11265282/Numerology-miron1126">Код</a></p>
+<p><a href="https://github.com/miron11265282/Numerology-miron1126/releases"><b>Скачать</b></a> &nbsp; <a href="https://miron11265282.github.io/Numerology-miron1126/">Сайт</a> &nbsp; <a href="https://github.com/miron11265282/Numerology-miron1126">Код</a></p>
 </td>
 </tr>
 </table>
