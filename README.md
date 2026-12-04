@@ -2,7 +2,7 @@
 
 ### Привет, я Мирон
 
-Делаю игры про технику: чинить телефоны, прошивать смартфоны, собирать компьютеры, доставать удалённые файлы. Пишу на JavaScript без фреймворков, иногда беру Godot и Python. Всё бесплатно, большую часть можно запустить прямо в браузере.
+Делаю игры про технику: чинить телефоны, прошивать смартфоны, собирать компьютеры, доставать удалённые файлы. А ещё одну про бабушкино кафе с блинами. Пишу на JavaScript без фреймворков, иногда беру Godot и Python. Всё бесплатно, большую часть можно запустить прямо в браузере.
 
 Нашёл баг или есть идея? Пиши в [Telegram @miron1126](https://t.me/miron1126), я читаю всё. Трейлеры лежат на [YouTube](https://www.youtube.com/@Miron11265), все проекты на одном 3D-сайте, где телефон разбирается и превращается в компьютер: [miron11265282.github.io](https://miron11265282.github.io/).
 
@@ -48,6 +48,13 @@
 <a href="https://miron11265282.github.io/Numerology-miron1126/"><img src="assets/bento/nm.webp" alt="Нумерология" width="100%"></a>
 <p><a href="https://github.com/miron11265282/Numerology-miron1126/releases"><b>Скачать</b></a> &nbsp; <a href="https://miron11265282.github.io/Numerology-miron1126/">Сайт</a> &nbsp; <a href="https://github.com/miron11265282/Numerology-miron1126">Код</a></p>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://miron11265282.github.io/CookingMiron1126/"><img src="assets/bento/ck.webp" alt="CookingMiron1126" width="100%"></a>
+<p><a href="https://github.com/miron11265282/CookingMiron1126/releases/latest/download/CookingMiron1126-Setup.exe"><b>Скачать для Windows</b></a> &nbsp; <a href="https://github.com/miron11265282/CookingMiron1126/releases/latest">Mac и Linux</a> &nbsp; <a href="https://miron11265282.github.io/CookingMiron1126/">Сайт</a> &nbsp; <a href="https://github.com/miron11265282/CookingMiron1126">Код</a></p>
+</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
